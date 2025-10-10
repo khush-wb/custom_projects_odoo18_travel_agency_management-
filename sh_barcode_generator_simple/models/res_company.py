@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 ##############################################################################
 #
-#    OpenERP, Open Source Management Solution
+#    OpenERP, Open Source Management Solutions
 #    Copyright (C) Wan Buffer Solution (<https://wanbuffer.com/>).
 #
 #    For Module Support : info@wanbuffer.com or Call : +91 9638442270

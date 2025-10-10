@@ -31,7 +31,7 @@ class ProductTemplate(models.Model):
             self.sh_product_barcode_img = base64.b64encode(img_barcode)
 
     def generate_barcode_image(self, ean):
-        # generate Barcode image
+        # generate Barcode images
         try:
             ean_barcode = self.env['ir.actions.report'].barcode(
                 'EAN13', ean, width=500, height=90, humanreadable=0)

@@ -28,13 +28,13 @@ class ShProductProduct(models.Model):
     def action_generate_barcode(self):
         if self:
             for rec in self:
-                # Generate base EAN code
+                # Generate base EAN codes 
                 ean = sh_barcode.generate_ean(self.env.company.sh_barcode_type)
                 
                 # Apply prefix/suffix logic
                 final_barcode = self._apply_prefix_suffix(ean)
                 
-                rec.barcode = final_barcode
+                rec.barcode = final_barcode  
                 rec.generate_barcode_image(final_barcode)
 
     def _apply_prefix_suffix(self, base_barcode):

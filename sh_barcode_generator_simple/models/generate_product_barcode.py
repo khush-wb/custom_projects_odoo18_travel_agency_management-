@@ -73,6 +73,6 @@ class GenerateProductBarcode(models.Model):
 
     def _apply_prefix_suffix_delegated(self, base_barcode):
         """Delegate to product.product method - avoid duplication"""
-        # Create a temporary product.product instance to use its method
+        # Create a temporary product.product instance to use its methods
         temp_product = self.env['product.product']
         return temp_product._apply_prefix_suffix(base_barcode)
