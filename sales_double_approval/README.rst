@@ -1,7 +1,3 @@
-.. image:: https://img.shields.io/badge/license-AGPL--3-blue.svg
-    :target: https://www.gnu.org/licenses/agpl-3.0-standalone.html
-    :alt: License: AGPL-3
-
 Sales Order Double Approval
 ===========================
 This module helps to set two separate approvals process for a sale order to ensure accuracy and compliance.
@@ -12,8 +8,7 @@ Configuration
 
 Company
 -------
-* `Cybrosys Techno Solutions <https://cybrosys.com/>`__
-
+* `WanBuffer Technologies Pvt Ltd <https://wanbuffer.com>`__
 License
 -------
 Affero General Public License, v3.0 (AGPL v3)
@@ -21,29 +16,22 @@ Affero General Public License, v3.0 (AGPL v3)
 
 Credits
 -------
-* Developers : (V15) Mufeeda P P,
-               (V16) Ajith V,
-               (V17) Ajith V,
-               (V18) Aysha Shalin
-  Contact: odoo@cybrosys.com
-
+* Developers :(V18) Khush Thakkar
+  Contact:  https://wanbuffer.com
 Contacts
 --------
-* Mail Contact : odoo@cybrosys.com
-* Website : https://cybrosys.com
-
+* Mail Contact : https://wanbuffer.com/contact-us
+  Website :  https://wanbuffer.com
 Bug Tracker
 -----------
 Bugs are tracked on GitHub Issues. In case of trouble, please check there if your issue has already been reported.
 
 Maintainer
 ==========
-.. image:: https://cybrosys.com/images/logo.png
-   :target: https://cybrosys.com
 
-This module is maintained by Cybrosys Technologies.
 
-For support and more information, please visit `Our Website <https://cybrosys.com/>`__
+This module is maintained by WanBuffer Technologies Pvt Ltd. Ltd.
+* `WanBuffer Technologies Pvt Ltd <https://wanbuffer.com>`__
 
 Further information
 ===================

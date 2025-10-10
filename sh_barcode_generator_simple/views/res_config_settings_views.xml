@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sh_barcode_generator_res_config_settings_form" model="ir.ui.view">
+        <field name="name">sh.barcode.generator.res.config.settings.form</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+
+            <div id="languages" position="after">
+                <block title="Barcode Generator Configuration" groups="sh_barcode_generator_simple.group_barcode_generator" name="barcode_generator_configuration">
+                    
+                    <!-- First Row: Generate Product Barcode + Barcode Type -->
+                    <div class="row mt16">
+                        <div class="col-6">
+                            <div class="o_setting_box">
+                                <div class="o_setting_left_pane">
+                                    <field name="generate_barcode_on_product"/>
+                                </div>
+                                <div class="o_setting_right_pane">
+                                    <label for="generate_barcode_on_product" string="Generate Product Barcode On Product Create?"/>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6">
+                            <div class="o_setting_box">
+                                <div class="o_setting_right_pane">
+                                    <label for="sh_barcode_type" string="Barcode-Type (Product)"/>
+                                    <field name="sh_barcode_type" class="o_light_label"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Row: Add Prefix and Suffix checkbox (UNDER with indentation) -->
+                    <div class="row mt16" invisible="generate_barcode_on_product == False">
+                        <div class="col-12">
+                            <div class="o_setting_box" style="margin-left: 30px; border-left: 2px solid #dee2e6; padding-left: 15px;">
+                                <div class="o_setting_left_pane">
+                                    <field name="enable_prefix_suffix"/>
+                                </div>
+                                <!-- <div class="o_setting_right_pane"> -->
+                                <div>
+                                    <label for="enable_prefix_suffix" string="Add Prefix and Suffix"/>
+                                    <div class="text-muted small">
+                                        User enable the Prefix and Suffix
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Third Row: Prefix and Suffix fields (indented further) --> 
+                    <div class="row mt16" invisible="enable_prefix_suffix == False or generate_barcode_on_product == False">
+                        <div class="col-6">
+                            <!-- UPDATED: Better empty check for suffix field -->
+                            <div class="o_setting_box" invisible="add_suffix" 
+                                style="margin-left: 60px; border-left: 2px solid #ccc; padding-left: 15px;">
+                                <div>
+                                    <label for="add_prefix" string="Prefix"/>
+                                    <field name="add_prefix" placeholder="Enter prefix..." class="o_light_label"/>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-6">
+                            <!-- UPDATED: Better empty check for prefix field -->
+                            <div class="o_setting_box" invisible="add_prefix" 
+                                style="margin-left: 60px; border-left: 2px solid #ccc; padding-left: 15px;">
+                                <div >
+                                    <label for="add_suffix" string="Suffix"/>
+                                    <field name="add_suffix" placeholder="Enter suffix..." class="o_light_label"/>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </block>
+            </div>
+
+        </field>
+    </record>
+</odoo>
