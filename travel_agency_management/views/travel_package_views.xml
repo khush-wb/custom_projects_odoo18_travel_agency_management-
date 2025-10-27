@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Form View -->
+        <record id="view_travel_package_form" model="ir.ui.view">
+            <field name="name">travel.package.form</field>
+            <field name="model">travel.package</field>
+            <field name="arch" type="xml">
+                <form string="Travel Package">
+                    <sheet>
+                        <group>
+                            <group>
+                                <field name="name"/>
+                                <field name="destination"/>
+                            </group>
+                    
+                            <group>
+                                <field name="duration"/>
+                                <field name="description"/>
+                            </group>
+                        </group>
+                        <notebook>
+                            <page string="Costs">
+                                <group>
+                                    <field name="hotel_cost"/>
+                                    <field name="transport_cost"/>
+                                    <field name="meal_cost"/>
+                                    <field name="activities_cost"/>
+                                    <field name="total_cost"/>
+                                </group>
+                            </page>
+                            <page string="Availability">
+                                <group>
+                                    <field name="available_from"/>
+                                    <field name="available_to"/>
+                                </group>
+                            </page>
+                            <page string="Bookings">
+                                <field name="booking_ids"/>
+                            </page>
+                            <page string="Itineraries">
+                                <field name="itinerary_ids"/>
+                            </page>
+                        </notebook>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Tree View -->
+        <record id="view_travel_package_tree" model="ir.ui.view">
+            <field name="name">travel.package.tree</field>
+            <field name="model">travel.package</field>
+            <field name="arch" type="xml">
+                <list string="Travel Packages">
+                    <field name="name"/>
+                    <field name="destination"/>
+                    <field name="duration"/>
+                    <field name="total_cost"/>
+                    <field name="state"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- Action -->
+        <record id="action_travel_package" model="ir.actions.act_window">
+            <field name="name">Travel Packages</field>
+            <field name="res_model">travel.package</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+    </data>
+</odoo>

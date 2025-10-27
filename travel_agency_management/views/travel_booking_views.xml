@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Form View -->
+        <record id="view_travel_booking_form" model="ir.ui.view">
+            <field name="name">travel.booking.form</field>
+            <field name="model">travel.booking</field>
+            <field name="arch" type="xml">
+                <form string="Travel Booking">
+                    <header>
+                        <field name="state" widget="statusbar"/>
+                    </header>
+
+                    <sheet>
+                        <group>
+                            <group> 
+                                <field name="name"/>
+                                <field name="package_id"/>
+                                <field name="customer_id"/>
+                            </group>
+                        
+                            <group>
+                                <field name="booking_date"/>
+                                <field name="num_travelers"/>
+                                <field name="total_price"/>
+                            </group>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <!-- Tree View -->
+        <record id="view_travel_booking_tree" model="ir.ui.view">
+            <field name="name">travel.booking.tree</field>
+            <field name="model">travel.booking</field>
+            <field name="arch" type="xml">
+                <list string="Travel Bookings">
+                    <field name="name"/>
+                    <field name="package_id"/>
+                    <field name="customer_id"/>
+                    <field name="booking_date"/>
+                    <field name="total_price"/>
+                    <field name="state"/>
+                </list>
+            </field>
+        </record>
+
+        <!-- Action -->
+        <record id="action_travel_booking" model="ir.actions.act_window">
+            <field name="name">Travel Bookings</field>
+            <field name="res_model">travel.booking</field>
+            <field name="view_mode">list,form</field>
+        </record>
+
+    </data>
+</odoo>
+           

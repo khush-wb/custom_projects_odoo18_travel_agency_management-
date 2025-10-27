@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+
+        <!-- Main Menu -->
+        <menuitem id="menu_travel_agency_root"
+                  name="Travel Agency"
+                  sequence="10"/>
+
+        <!-- Travel Packages Menu -->
+        <menuitem id="menu_travel_package"
+                  name="Travel Packages"
+                  parent="menu_travel_agency_root"
+                  action="action_travel_package"
+                  sequence="10"/>
+
+        <!-- Travel Bookings Menu -->
+        <menuitem id="menu_travel_booking"
+                  name="Travel Bookings"
+                  parent="menu_travel_agency_root"
+                  action="action_travel_booking"
+                  sequence="20"/>
+
+        <!-- Travel Itineraries Menu -->
+        <menuitem id="menu_travel_itinerary"
+                  name="Travel Itineraries"
+                  parent="menu_travel_agency_root"
+                  action="action_travel_itinerary"
+                  sequence="30"/>
+
+    </data>
+</odoo>
